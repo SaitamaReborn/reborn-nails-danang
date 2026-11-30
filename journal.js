@@ -14,6 +14,91 @@
 
 const JOURNAL = [
 {
+    "slug": "head-spa-pedicure-massage-for-men-da-nang",
+    "title": "What men book here · head spa, pedicure and massage in Da Nang",
+    "desc": "Head spa, spa pedicure, massage and waxing for men in Da Nang · what each treatment involves, what it costs, and the four questions men ask at the desk.",
+    "date": "2026-11-30",
+    "cat": "Guides",
+    "read": 7,
+    "hero": "chand.jpg",
+    "tldr": [
+      "Nothing on the menu is gendered. The head spa is unisex and busy with male travellers after a beach day or a round of golf, and every ritual on it already includes the neck and shoulder massage that is usually the real reason for coming.",
+      "A pedicure here is foot maintenance and nothing has to be painted. Soft Touch is 40 minutes at 250K, Deep Care 65 minutes at 450K with foot steaming and the intensive heel treatment. Gel polish for toes is a separate 180K line you can leave off.",
+      "Massage is sold in pieces, so buy the part that hurts: foot and calf 100K for 15 minutes or 190K for 30, full body 340K for 60, hot stone therapy across face, neck and shoulders 120K.",
+      "Walk in any day between 9 AM and 8 PM for anything short. Two technicians can work on one person at once, so couples sit side by side and finish together."
+    ],
+    "body": [
+      {
+        "h": "The question that gets asked from the pavement",
+        "p": [
+          "A fair number of men arrive at this salon without coming in. They stand at the gate while their partner asks whether we do men, or they wait at the café opposite and get sent a photo of the menu. From outside the hesitation makes sense: flowers on the gate, a cream interior, nail art in the window.",
+          "Short answer. Nothing on this menu changes when a man takes the chair, and the head spa especially stays busy with male travellers, often after a day at the beach or a round of golf. The difference is which lines they use. Most men come in with a stiff neck, a pair of neglected feet and no interest whatsoever in colour, and the price list has plenty for exactly that.",
+          "So here is the same menu read from that angle, with what each thing actually involves and what it costs."
+        ]
+      },
+      {
+        "h": "Start with the head spa, and read it as a neck treatment",
+        "p": [
+          "In Vietnam, having your hair washed at a shop is an errand rather than an event, which is the single most useful thing to know before booking one. The basic hair wash is 25 minutes and 120K: a double herbal wash, a scalp massage, and you are back on the street in under half an hour.",
+          "The reason to go longer has little to do with hair. Neck and shoulder massage is included in every head spa ritual on the menu, and for most men that is the real purchase. Scooter traffic, a laptop at a café table, a long-haul seat and a golf swing all land in the same two muscles. The Relax Ritual is 45 minutes at 250K and keeps the washing and the massage without the facial work. Deep Relax is 60 minutes at 380K, Warm Stone Escape 70 minutes at 450K.",
+          "Our best seller is the 80-minute Reborn Signature at 500K, with nineteen steps, and it helps to know what is inside before you commit. Your face gets minutes 10 to 35: cleansing, light exfoliation, a quartz-stone massage, herbal steam, then a mask. Some men end up liking that stretch more than the hair part. Others would rather spend the money on the neck, and for them the shorter rituals are the honest answer. The whole ladder, 120K to 850K, is on the <a href=\"/services/head-spa-hair-wash/\">head spa page</a>.",
+          "Two practical notes. Come with your hair unwashed, because washing it beforehand costs you the opening of your own treatment. And every full ritual finishes with a blow-dry and hair oil, which on short hair takes about as long as it sounds."
+        ]
+      },
+      {
+        "h": "A pedicure is foot maintenance, and nothing has to be painted",
+        "p": [
+          "This is where the hesitation really lives. Men hear the word pedicure and picture polish. On this menu polish is a separate line, 180K for gel on toes, and leaving it off raises nobody's eyebrows.",
+          "Instead, you are paying for twelve steps of work on your feet. Deep Care (65 minutes, 450K) goes through a warm herbal soak, cuticle care, nail shaping, heel buffing, foot steaming, exfoliation, an intensive heel treatment, a hydrating mask, a foot and calf massage, a warm towel wrap, nourishing oils, then fruit. Soft Touch, at 40 minutes and 250K, is a short version of the same idea. The Relaxing Ritual runs 55 minutes at 380K, the Reborn Signature 75 minutes at 590K. Hot stones add 80K to any of them.",
+          "After a while in Vietnam, your heels will argue the case better than we could. Sandals every day, a scooter footrest, sand all through the dry months and wet streets all through the rainy ones. The <a href=\"/services/spa-pedicure/\">spa pedicure page</a> lists all twelve steps.",
+          "One line worth drawing clearly: a salon does cosmetic foot care. If a toenail is painful, inflamed or growing into the skin, or if you are diabetic, that belongs to a clinic, and a careful technician will say so instead of working on it."
+        ]
+      },
+      {
+        "h": "Massage, chosen by the part that hurts",
+        "p": [
+          "Around My Khe Beach an hour of massage usually runs 400K to 600K, and beach-side spas charge 10 to 30 percent more than the streets behind them. We sell ours in pieces instead, which means you can buy only the part you came for.",
+          "A foot and calf massage is 100K for 15 minutes or 190K for 30, taken in the same cream leather armchairs with a warm herbal soak first, and it is already inside every spa pedicure ritual from 250K up. A full body massage is 60 minutes at 340K. Hot stones add 80K to anything. Hot stone therapy across the face, neck and shoulders is 120K on its own, and a focused facial massage is 90K for 15 minutes. It is all set out on the <a href=\"/services/massage/\">massage page</a>.",
+          "Pressure is a conversation rather than a setting. Our technicians work the classic Vietnamese foot and calf sequence with firm, warm pressure, and you can ask for lighter or stronger at any point. Saying nothing and quietly enduring it is a habit worth dropping at the door."
+        ]
+      },
+      {
+        "h": "Hands, nails and the lines men skip",
+        "p": [
+          "Booking a manicure without colour is perfectly normal, and it is one of the cheapest things we do. Base and top coat only costs 100K and leaves nothing to see except a tidy nail. If your nails split or peel, a hard gel strengthening layer starts from 60K. One tip repair is 55K and takes about ten minutes, and the set we repair does not need to have been ours.",
+          "Waxing is done in a private treatment room. Prices go 90K for an upper lip, 120K for underarms, 180K for half arms, 350K for full arms, 250K for half legs and 480K for full legs. Those last two lines get more use from cyclists and swimmers than from anyone else. If something is not printed on the list, ask at reception instead of guessing from it."
+        ]
+      },
+      {
+        "h": "The four things men ask at the desk",
+        "p": [
+          "<strong>Do I need to book?</strong> Walk in any day between 9 AM and 8 PM for a wash, a foot massage or a short pedicure. Anything over an hour is worth reserving, and late afternoon is the first part of the day to fill. WhatsApp, Instagram and the phone all reach the same floor.",
+          "<strong>Can we come together?</strong> Yes, most couples do. The chairs sit side by side. Two technicians can also work on one person at once, so a head spa and a pedicure can end at the same moment rather than one of you waiting outside with a coffee.",
+          "<strong>Will anyone speak English?</strong> English and Vietnamese are spoken on the floor, the iPad menu runs in 20 languages, and Fiona, who owns the salon, runs the floor herself and speaks fluent English. Your technician totals the visit before anything begins, which is the moment to drop a line rather than meet it at the till.",
+          "<strong>Is it clean?</strong> Each tool is sterilised before it touches you, and files and buffers are used only once. That matters more on feet than on hands. It is also a fair question to ask at the door of any salon, in any city. We are at 56 Châu Thị Vĩnh Tế in An Thuong, 880 m from My Khe Beach, and the <a href=\"https://www.google.com/maps/dir/?api=1&destination=Reborn+Nails+%26+Retreat+Da+Nang&destination_place_id=ChIJ4S2_LGIXQjER5UUCohuc8V4\" rel=\"noopener\">directions are here</a>."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Can men get a head spa in Da Nang?",
+        "Yes. It is a unisex ritual and very popular with male travellers, often after the beach or golf. At Reborn the shortest option is the basic hair wash (25 minutes, 120K): a double herbal wash plus a scalp massage. Every head spa ritual on the menu includes neck and shoulder massage, from the 45-minute Relax Ritual at 250K up to the 105-minute Luxury Skin Recovery at 850K. The longer rituals do open with facial cleansing and a mask, and the 80-minute Reborn Signature at 500K gives minutes 10 to 35 to your face. Arrive with your hair unwashed."
+      ],
+      [
+        "Do I have to have my toenails painted if I book a pedicure?",
+        "No. Polish sits on its own line of the menu (180K for gel on toes), and you can book any ritual without it. What the treatment covers is foot care: a warm herbal soak, cuticle work, nail shaping and heel buffing, then foot steaming, exfoliation, an intensive heel treatment, a hydrating mask, a foot and calf massage and a warm towel wrap. Soft Touch runs 40 minutes at 250K. Deep Care, which includes the steaming and the heel treatment, is 65 minutes at 450K."
+      ],
+      [
+        "How much does a massage cost for men in Da Nang?",
+        "The same as for anyone else. Beach-area spas around My Khe usually charge 400K to 600K for an hour, with beach-side places 10 to 30 percent above the streets behind them. At Reborn a foot and calf massage is 100K for 15 minutes or 190K for 30, a full body massage is 340K for 60 minutes, hot stones add 80K, and hot stone therapy across the face, neck and shoulders is 120K. Neck and shoulder work is already included in every head spa ritual, so it never needs adding on."
+      ],
+      [
+        "Can my partner and I book treatments at the same time?",
+        "Yes. For couples and friends the chairs sit side by side, and two technicians can work on one guest at once, so two different treatments can be timed to end together. Walk-ins are welcome every day from 9 AM to 8 PM for anything short. If you plan a stacked visit, or anything over an hour, message ahead on WhatsApp or Instagram with how many people are coming and how much time you have, because late afternoon fills first."
+      ]
+    ]
+  },
+{
     "slug": "nail-upkeep-cycle-living-in-da-nang",
     "title": "Living in Da Nang · the upkeep cycle for nails, feet and scalp",
     "desc": "Nail and spa upkeep when you live in Da Nang · how often gel, builder gel, pedicures and head spa need redoing, what each visit costs and where money leaks.",

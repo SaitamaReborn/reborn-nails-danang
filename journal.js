@@ -14,6 +14,92 @@
 
 const JOURNAL = [
 {
+    "slug": "nails-waxing-head-spa-before-an-event-da-nang",
+    "title": "Booking backwards · timing nails, waxing and head spa before the date",
+    "desc": "A wedding in Hoi An, a party or a flight home · which treatment belongs five days out, which belongs the day before, and what should never be booked same day.",
+    "date": "2026-12-07",
+    "cat": "Guides",
+    "read": 7,
+    "hero": "arch.jpg",
+    "tldr": [
+      "Waxing is the one thing that cannot be same day. Hair needs to reach about 5 mm, and skin wants a couple of days before sun or salt water. Underarms 120K, half legs 250K, full legs 480K.",
+      "Nails three to four days out. Gel polish is 200K and about 45 minutes, a builder gel set 400K and around 80. That margin is what makes the 55K tip repair useful instead of theoretical.",
+      "Head spa the day before, not the morning of. Every full ritual ends in a blow-dry and hair oil rather than a style, and the longer ones take your makeup off on the way in.",
+      "Pedicure any time in the last three days. The 65-minute Deep Care at 450K is the one with the heel treatment, which matters more than colour inside shoes you have never worn."
+    ],
+    "body": [
+      {
+        "h": "The date is fixed. The salon visit usually is not",
+        "p": [
+          "Most of the appointments that go wrong here were booked on the right day of the week but the wrong day of the month. One guest has a wedding in Hoi An on Saturday and walks in that Saturday morning. Another flies home Tuesday at six and asks for a full set at eight on Monday evening. In both cases the treatment is fine. It is the timing that does all the damage.",
+          "Da Nang brings complications of its own. Often the event is not in the city at all: Hoi An is a 35-minute drive away, and a lantern-town wedding day has a car journey in it, then heat and a great deal of walking, all before anyone takes a photograph. Flights leave the airport at uncivilised hours. Whatever you are preparing for, something comes attached to it that will eat the morning.",
+          "So book backwards from the date rather than forwards from today. Each treatment has a correct distance from the event, and they are not the same distance."
+        ]
+      },
+      {
+        "h": "Waxing goes first, and never in the last 48 hours",
+        "p": [
+          "Waxing is the one line on the menu with a hard rule attached at both ends. Hair has to be long enough to be gripped, around 5 mm, which means putting the razor away a couple of weeks beforehand rather than tidying up the night before you come in. Shave on Monday and a Thursday appointment has nothing to work with.",
+          "The other end of the rule is the one that ruins events. Freshly waxed skin stays pink and tender for a few hours, longer on legs than on an upper lip, and it does not want strong sun, salt water or a hot afternoon straight afterwards. Our own prep note asks guests to keep off strong sun the day before, and the same sense applies to the day after. Two or three days of clearance is the comfortable answer.",
+          "Upper lip costs 90K, underarms 120K, half arms 180K, full arms 350K, half legs 250K and full legs 480K, and each is done in a private treatment room, finishing with aftercare balm. You will find the list on the <a href=\"/services/waxing/\">waxing page</a>. If something you want is not printed there, ask at reception instead of reading an answer into the gap."
+        ]
+      },
+      {
+        "h": "Nails three to four days out",
+        "p": [
+          "Gel cures hard under the lamp before you stand up, so there is no drying time to plan around. What needs planning is everything either side of it.",
+          "Three reasons argue for a few days of margin. A design needs a brief before it can be painted, and since late afternoon is the first part of our day to fill, the Friday slot you want is much easier to hold on Tuesday. If your current set has to come off first, that costs time and money before the appointment has even started: 60K for gel colour, 70K for press-ons and 90K for builder gel. Should a corner lift, a single tip repair is 55K and roughly ten minutes, which only helps if a day is left in which to use it.",
+          "Going too early has its own cost. Hands run on a three to four week clock and it is regrowth at the cuticle that ends a set, not wear, so a manicure booked a fortnight before a wedding shows a line of your own nail by the day itself. Three or four days solves both problems at once.",
+          "Full-colour gel polish is 200K and takes about 45 minutes. A builder gel set on natural nails costs 400K and runs around 80 minutes, while BIAB is 300K and GelX extensions 280K. For a full cat eye or chrome set it is 180K, ombré or French is 220K, and hand-painted work adds 15K to 100K a nail on top of whichever base you pick. Send the reference photo with your message instead of producing it at the chair. Everything else is on the <a href=\"/services/nail-art/\">nail art page</a>.",
+          "One piece of steering for weddings specifically. Whatever length you are picturing, the photographs will mostly be of your hands holding something. A short, well-shaped nail reads better in a close-up than a long one fighting a bouquet, and it survives the car to Hoi An."
+        ]
+      },
+      {
+        "h": "The head spa belongs to the day before",
+        "p": [
+          "This is the booking people get backwards most often. A head spa is not a blow-out. Every full ritual here finishes with a blow-dry and hair oil, which is a clean, smooth finish rather than a set style, so taking one two hours before your hair needs to go up is simply buying the wrong product.",
+          "The longer rituals also open with facial cleansing, gentle exfoliation, herbal steam and a mask. Your makeup comes off on the way in, and skin that has just been steamed looks better the following morning than it does ninety minutes later. One clear night in between is the right distance.",
+          "At one end of the ladder is a 25-minute basic wash at 120K; at the other, the 105-minute Luxury Skin Recovery at 850K. In the middle sits the 80-minute Reborn Signature at 500K, and the 45-minute Relax Ritual at 250K fits a narrow gap in the schedule. Every one of them includes neck and shoulder work, and that is the part that earns its place the night before a long day on your feet. See the <a href=\"/services/head-spa-hair-wash/\">head spa page</a> for the full menu."
+        ]
+      },
+      {
+        "h": "Feet, and the shoes nobody breaks in",
+        "p": [
+          "Feet are where event planning quietly fails. The shoes come out of a box, they have never been worn for six hours, and the heels going into them have had a month of sandals, hot sand and a scooter footrest.",
+          "So book the pedicure with heel work in it rather than the one with colour in it. Deep Care is 65 minutes at 450K and includes foot steaming, exfoliation and an intensive heel treatment. Soft Touch at 40 minutes and 250K is the short version of the same idea, and the 75-minute Reborn Signature is 590K. Gel polish for toes is 180K and comfortably outlasts any single occasion, which makes toes the cheapest item here to get out of the way early. The twelve steps are listed on the <a href=\"/services/spa-pedicure/\">spa pedicure page</a>.",
+          "Anywhere in the last three days works. If the event involves standing, the day before beats the day after: a pedicure before new shoes is a precaution, and the same pedicure afterwards is a repair job."
+        ]
+      },
+      {
+        "h": "The week laid out, and how to hold the slots",
+        "p": [
+          "Put together, the plan looks like this. Five to seven days out comes waxing, along with removal of whatever set you have on now if it is coming off. Three to four days out, nails, with the design agreed when you book. One to three days out is for the pedicure. On the evening before, the head spa, early enough that your hair is properly dry before you sleep on it. Nothing goes on the day itself, which is the whole point of the exercise.",
+          "Groups follow the same shape, booked earlier. Chairs sit side by side and two technicians can work on one guest at once, so a wedding party gets sequenced instead of queued. Tell us how many people are coming and how much time you have, and that becomes an afternoon we have planned rather than a surprise at the door.",
+          "If you are reading this the day after rather than the week before, the menu points that way too. A full body massage is 340K for 60 minutes, foot and calf work is 100K for 15 minutes or 190K for 30, and hot stone therapy across the face, neck and shoulders is 120K. They are on the <a href=\"/services/massage/\">massage page</a>, and they are what a wedding in the heat actually calls for the next morning.",
+          "We open daily from 9 AM to 8 PM, and walk-ins are welcome whenever a chair is free, although late afternoon fills first and event weeks fill well before that. WhatsApp, Instagram and the phone all reach the same floor. Each tool is sterilised before it touches you, and files and buffers are single use. You will find us at 56 Châu Thị Vĩnh Tế in An Thuong, 880 m from My Khe Beach (a 10 to 12 minute walk), and the <a href=\"https://www.google.com/maps/dir/?api=1&destination=Reborn+Nails+%26+Retreat+Da+Nang&destination_place_id=ChIJ4S2_LGIXQjER5UUCohuc8V4\" rel=\"noopener\">directions are here</a>."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "How many days before a wedding should I get my nails done?",
+        "Three to four days is the window. Under the lamp gel cures hard, so drying time is not a worry, but a few days of margin means the design can be briefed properly, the slot you want is still open, and a lifted corner can be fixed before the date and not after it: a single tip repair is 55K and about ten minutes. Avoid booking much earlier than that, since hands run on a three to four week cycle and regrowth at the cuticle will show. Gel polish costs 200K and takes about 45 minutes; a builder gel set is 400K and around 80 minutes."
+      ],
+      [
+        "How long before an event should I get waxed?",
+        "Two or three days. For wax to grip, hair needs to be around 5 mm, so stop shaving a couple of weeks ahead. Freshly waxed skin also stays pink and tender for a few hours and does not want strong sun, a beach afternoon or salt water right afterwards, which rules out the morning of. At Reborn, waxing takes place in a private treatment room and ends with aftercare balm: upper lip 90K, underarms 120K, half arms 180K, full arms 350K, half legs 250K, full legs 480K."
+      ],
+      [
+        "Should I book a head spa before or after my event?",
+        "Before, and the evening before rather than the morning of. A head spa is not a blow-out: every full ritual finishes with a blow-dry and hair oil, which is a clean finish rather than a set style, and the longer rituals begin with facial cleansing, exfoliation, herbal steam and a mask, so your makeup comes off on the way in. Skin looks better the next morning than it does straight afterwards. The 80-minute Reborn Signature is 500K, the 45-minute Relax Ritual 250K, and the ladder runs from 120K to 850K."
+      ],
+      [
+        "Can a group book nails and pedicures together before a wedding in Da Nang?",
+        "Yes, and it is worth arranging early. The chairs sit side by side for couples and friends, and two technicians can work on the same guest at once, so several people and several treatments can be sequenced to finish together instead of queued one after another. Message ahead on WhatsApp or Instagram saying how many people are coming and how much time you have. We are open daily from 9 AM to 8 PM at 56 Châu Thị Vĩnh Tế, 880 m from My Khe Beach, and late afternoon slots are the first to go."
+      ]
+    ]
+  },
+{
     "slug": "head-spa-pedicure-massage-for-men-da-nang",
     "title": "What men book here · head spa, pedicure and massage in Da Nang",
     "desc": "Head spa, spa pedicure, massage and waxing for men in Da Nang · what each treatment involves, what it costs, and the four questions men ask at the desk.",

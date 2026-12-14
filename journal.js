@@ -14,6 +14,91 @@
 
 const JOURNAL = [
 {
+    "slug": "how-far-is-reborn-from-your-da-nang-hotel",
+    "title": "How far is it, really · the salon from where you are staying in Da Nang",
+    "desc": "Walking and Grab times to the salon from An Thuong, My Khe, the city centre, the Non Nuoc resorts and Hoi An, and what is worth booking from each distance.",
+    "date": "2026-12-14",
+    "cat": "Guides",
+    "read": 7,
+    "hero": "salon.jpg",
+    "tldr": [
+      "Staying under 1.5 km away, which covers An Thuong, My An, My Khe and most beach hotels, means a 6 to 19 minute walk. At that range the short treatments make sense too: a 25-minute basic wash is 120K, foot and calf massage 100K for 15 minutes.",
+      "From the riverfront and the city centre, 1.6 to 3 km, it is under 10 minutes by Grab. Short enough, but message ahead so the ride is not spent discovering that every chair is taken.",
+      "Beyond 4 km, from the Non Nuoc resorts, Son Tra or the Marble Mountains, reckon on 13 to 30 minutes. Make one journey carry two treatments: the 80-minute head spa at 500K plus the 65-minute Deep Care pedicure at 450K fills an afternoon.",
+      "Hoi An is 21.8 km, close to an hour each way. Worth it as a half day rather than for a manicure, and we are at 56 Châu Thị Vĩnh Tế either way."
+    ],
+    "body": [
+      {
+        "h": "The number alone decides nothing",
+        "p": [
+          "Our most common first message is some version of how far are you from my hotel. That is the right question, but on its own the answer settles nothing: Da Nang's beach quarter is small, and nearly everything in it is close. A small number cannot tell you whether the treatment you had in mind is worth making the journey twice over.",
+          "Here is a working rule: the treatment should outlast the round trip. A 25-minute basic hair wash at 120K makes sense to drop into from two streets away and little sense as a half-hour drive, whereas an 80-minute ritual survives a Grab ride from anywhere in the city. Weigh the distance against the minutes you are buying.",
+          "We are at 56 Châu Thị Vĩnh Tế, in An Thuong, 880 m from My Khe Beach, which is a 10 to 12 minute walk. Every figure below is measured in a straight line from that address, the same way the distances on our <a href=\"/da-nang/\">Da Nang distance pages</a> are worked out. A real route runs a little longer, and Vo Nguyen Giap at sunset adds a few more minutes on top. Treat them as the shape of the trip rather than a promise."
+        ]
+      },
+      {
+        "h": "Inside 1.5 km, you walk",
+        "p": [
+          "In this zone the question answers itself. Nguyen Van Thoai Street is 460 m away, roughly six minutes. The An Thuong hostels and homestays are at 710 m, nine minutes, and the <a href=\"/nail-salon/an-thuong-area/\">An Thuong tourist area</a> proper at 730 m, ten. Vo Nguyen Giap, the beach boulevard, is 780 m, and My An 810 m. Two streets over, An Thuong night market is 830 m. <a href=\"/nail-salon/my-khe-beach/\">My Khe Beach</a> is the 880 m landmark we give everybody: twelve minutes on foot.",
+          "A little further out, still walkable: Balcona at 940 m, Muong Thanh Luxury and Sala Danang Beach at 1.1 km each, roughly a quarter of an hour, and Ho Xuan Huong Street at 1.4 km, nineteen minutes. In the heat, 1.4 km is a real walk, and a Grab from there costs about as much as a coffee.",
+          "At this range the difference is the bottom of the menu. Short treatments only make sense for people who can drop in: the 25-minute basic wash at 120K, foot and calf massage at 100K for 15 minutes or 190K for 30, a single tip repair at 55K and about ten minutes, gel polish for toes at 180K. Guests who stay in An Thuong usually come to us three or four times over a fortnight rather than once. That is what the short end of the <a href=\"/services/head-spa-hair-wash/\">head spa menu</a> is for.",
+          "We take walk-ins every day from 9 AM to 8 PM whenever a chair is free. Late afternoon is the first part of the day to fill, so late morning is the easy time to turn up without warning."
+        ]
+      },
+      {
+        "h": "The riverfront and the city centre, under ten minutes",
+        "p": [
+          "From 1.6 to 3 km, walking stops making sense, yet the ride barely counts as one. Love Bridge and Melia Vinpearl Riverfront lie 1.6 km out, around six minutes. <a href=\"/nail-salon/dragon-bridge/\">Dragon Bridge</a> is 1.7 km, Furama Resort 1.8 km and Radisson 1.9 km, about seven each. The Cham Museum is at 2 km, À La Carte Danang Beach at 2.1 km and Premier Village at 2.2 km.",
+          "Push a little further and it is still single digits. Hai Chau, the downtown district on the west bank, is 2.3 km and about eight minutes, as is Wink Hotel. Han Market is 2.4 km, TIA Wellness 2.5 km, Hilton and Fusion Suites 2.6 km, Pham Van Dong Beach 2.6 km, Novotel and Grand Mercure 2.9 km and ten minutes.",
+          "One treatment still justifies the trip at this range, and here booking starts to earn its keep. If you walk in from the next street and nothing is free, you lose very little. Do that after a ride across the Han River and it costs you the ride plus the wait. Send us a rough arrival time; we will hold a chair. Gel polish is 200K and takes about 45 minutes, the 45-minute Relax Ritual is 250K, and either turns a short drive into a decent evening out."
+        ]
+      },
+      {
+        "h": "Four kilometres and beyond · resorts, mountains, peninsula",
+        "p": [
+          "To the south and east of the city, the numbers take on a different character. Hyatt Regency is 3.9 km from us and Golden Bay 4 km, both roughly thirteen minutes. Ngu Hanh Son district is 4.5 km, Man Thai Beach 4.7 km, and the <a href=\"/nail-salon/marble-mountains/\">Marble Mountains</a> 5.9 km, eighteen minutes. Son Tra Peninsula and Non Nuoc Beach are each about 7 km, twenty minutes or so, with Danang Marriott at 7.3 km and Sheraton Grand at 7.9 km. At the far end, the list reaches Shilla Monogram at 10 km, InterContinental on Son Tra at 10.2 km (thirty minutes), and Mikazuki at 12.6 km.",
+          "Out here, one journey should cover more than one treatment. The chairs are side by side, and two technicians can work on the same guest at the same time, so a head massage and a manicure run in parallel rather than queueing. For a workable afternoon, pair the 80-minute Reborn Signature head spa at 500K with the 65-minute Deep Care pedicure at 450K: about two and a half hours in the building and one ride each way. That pedicure's twelve steps are listed on the <a href=\"/services/spa-pedicure/\">spa pedicure page</a>.",
+          "Most of the resorts out there have a spa of their own, and for a massage before dinner that is the obvious choice. Two things bring people in anyway. One is the arithmetic: a hair ritual at a beach resort runs several times 500K for a comparable length. The other is nail work, because resort spas rarely carry builder gel, GelX or hand-painted art. BIAB is 300K, GelX 280K, a builder gel set on natural nails 400K.",
+          "Tell us at booking how far you are coming. A guest arriving from Non Nuoc gets sequenced differently from one who lives around the corner, and that is worth a message rather than a surprise at the door."
+        ]
+      },
+      {
+        "h": "Hoi An, Ba Na Hills and the hour before your flight",
+        "p": [
+          "Hoi An is 21.8 km away, which with traffic is close to an hour each way. Nobody should drive that for a gel colour. It works as a half day, and the two longest things we do suit exactly that sort of visit: the 95-minute Reborn Ultimate Ritual at 750K and the 105-minute Luxury Skin Recovery at 850K, either of which can sit alongside a pedicure. People do make the trip, usually because the wedding they are dressing for is in the lantern town.",
+          "Ba Na Hills and the Golden Bridge are 27.6 km out. The useful advice there is about order rather than distance: come after, not before. A day of stairs, queues and a cable car argues for the 65-minute Deep Care at 450K, or for foot and calf work at 190K for 30 minutes if you are short of time.",
+          "Then there is the airport, 4.4 km away and about fourteen minutes, where the most wasted hour in Da Nang hides. Checkout tends to be at noon, and evening flights leave hours later. Ride included, that gap comfortably fits the 25-minute basic wash at 120K, gel polish at 200K in about 45 minutes, or 30 minutes of foot and calf massage at 190K. Message us before you check out. We cannot hold a chair we do not know is wanted."
+        ]
+      },
+      {
+        "h": "Finding the door, and holding the slot",
+        "p": [
+          "Our address is 56 Châu Thị Vĩnh Tế, Ngũ Hành Sơn. Typing the salon name into a Grab app finds us directly. When you are telling a driver out loud, the street name plus An Thuong is enough, and most drivers know the night market as a landmark. The <a href=\"https://www.google.com/maps/dir/?api=1&destination=Reborn+Nails+%26+Retreat+Da+Nang&destination_place_id=ChIJ4S2_LGIXQjER5UUCohuc8V4\" rel=\"noopener\">directions open here</a>; if your hotel is not named above, it is almost certainly on the <a href=\"/da-nang/\">distance list</a>, with its own walking and riding time.",
+          "WhatsApp, Instagram and the phone all reach the same floor, and an arrival window helps you more than an exact time, since we can shift a chair by twenty minutes more easily than we can invent one. We open daily 9 AM to 8 PM. English and Vietnamese are spoken and the iPad menu runs in 20 languages.",
+          "Whatever the distance turns out to be, what matters once you are in the chair does not change with it. Every tool is sterilised before it touches you, files and buffers are single use, and your technician totals your set on the iPad while you can still change your mind."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Where is Reborn Nails & Retreat and how far is it from My Khe Beach?",
+        "The salon is at 56 Châu Thị Vĩnh Tế, Ngũ Hành Sơn, in the An Thuong quarter of Da Nang. It is 880 m from My Khe Beach, a 10 to 12 minute walk, and roughly 730 m from the centre of the An Thuong tourist area. We are open every day from 9 AM to 8 PM and take walk-ins when a chair is free, though late afternoon fills first."
+      ],
+      [
+        "Is there a nail salon within walking distance of An Thuong?",
+        "Yes. Reborn sits 460 m from Nguyen Van Thoai Street, 710 m from the An Thuong hostels and homestays, 730 m from the An Thuong tourist area and 830 m from the An Thuong night market, which puts most of the quarter within a 6 to 11 minute walk. From that distance the short treatments are worth a drop-in: a 25-minute basic hair wash costs 120K, foot and calf massage 100K for 15 minutes, and a single broken tip 55K, taking about ten minutes."
+      ],
+      [
+        "How long does it take to reach the salon from the Non Nuoc resorts?",
+        "Non Nuoc Beach lies about 7.1 km from the salon, roughly twenty minutes by Grab or taxi; Danang Marriott is at 7.3 km and Sheraton Grand at 7.9 km. At that distance, two treatments in one trip make sense. Together the 80-minute Reborn Signature head spa at 500K and the 65-minute Deep Care pedicure at 450K add up to about two and a half hours, and since two technicians can work on one guest at once, the treatments overlap instead of queueing."
+      ],
+      [
+        "Can I fit a treatment in before my flight from Da Nang airport?",
+        "Da Nang airport is 4.4 km from the salon, about fourteen minutes by Grab, so a treatment between checkout and check-in is realistic. Inside an hour with the ride included you can take the 25-minute basic hair wash at 120K, gel polish at 200K in about 45 minutes, or a 30-minute foot and calf massage at 190K. Message us before you leave the hotel rather than on the way, since walk-in chairs depend on what is free at that moment."
+      ]
+    ]
+  },
+{
     "slug": "nails-waxing-head-spa-before-an-event-da-nang",
     "title": "Booking backwards · timing nails, waxing and head spa before the date",
     "desc": "A wedding in Hoi An, a party or a flight home · which treatment belongs five days out, which belongs the day before, and what should never be booked same day.",

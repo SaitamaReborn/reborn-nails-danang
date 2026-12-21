@@ -14,6 +14,92 @@
 
 const JOURNAL = [
 {
+    "slug": "nails-done-elsewhere-removal-repairs-da-nang",
+    "title": "Already wearing something · removal, repairs and the set you arrive in",
+    "desc": "What happens to the set you arrive in · removal from 60K, a tip repair at 55K, a fill against a fresh set, and the one message to send before you book.",
+    "date": "2026-12-21",
+    "cat": "Guides",
+    "read": 7,
+    "hero": "nails.jpg",
+    "tldr": [
+      "Removal is priced work and belongs in the total before anything starts: gel colour removal 60K, press-on removal 70K, builder gel removal 90K.",
+      "One broken nail does not need a new set. A single tip repair is 55K and about ten minutes. A builder gel fill is 380K against 400K for a fresh set, so structure you already have is the cheaper side of the menu.",
+      "Whether your old set can be filled or has to come off depends on the product underneath, which nobody can read from a photo of the colour. Tell us what it is, or that you do not know.",
+      "Do not peel a set off on the flight home. Peeling takes layers of nail plate with it, and the 60K you saved buys you a month of nails too thin to hold anything."
+    ],
+    "body": [
+      {
+        "h": "Almost nobody arrives with bare nails",
+        "p": [
+          "The question we hear most at our desk has nothing to do with colour. It is some version of <em>can you do anything with this</em>, asked with a hand held out. There are three weeks of growth at the cuticle, or one corner has lifted on day nine of a holiday, or a set done somewhere else in the quarter went wrong in a way the guest cannot quite name.",
+          "There are three arrivals here and they want different answers. A set applied at home before the flight, still sound but running out of road. Damage: a cracked tip, a lifted corner, one nail gone entirely. And work done here in Da Nang that you would rather have corrected than continued.",
+          "None of the three is a problem. All of them cost time before the treatment you came for begins, and that is the part worth planning. Someone who books 45 minutes for gel polish and turns up in builder gel has not booked enough of the afternoon, and finding that out at the door helps nobody."
+        ]
+      },
+      {
+        "h": "Removal is a line on the menu, not a courtesy",
+        "p": [
+          "Start with the money, because this is where salons differ most and where guests get caught out. Removal is priced work. Gel colour removal is 60K, press-on removal 70K and builder gel removal 90K. Each one sits on the printed menu beside everything else, and your technician totals the visit on the iPad before a tool is picked up, so removal appears in the figure you agree to rather than at the till afterwards.",
+          "Anywhere else, ask. A price for a full set that says nothing about what is coming off first is half a price, and the missing half is rarely filled in your favour. Put it plainly at the desk: what does this cost with removal included. A salon that knows its own menu answers in one sentence.",
+          "Next is how it is done, which you can watch. Soak-off gel comes away with acetone and time. A drill is fine for taking the shine and the bulk off the top, but it has no place grinding at the nail plate underneath. Nothing should be levered, snapped or pulled. When a nail is not ready, it goes back under the wrap for a few more minutes. Removal that hurts is removal done in a hurry, and that rush is the salon's problem being passed on to your nails."
+        ]
+      },
+      {
+        "h": "Repair before you replace",
+        "p": [
+          "A single broken tip does not end a set. A tip repair or extension is 55K and takes about ten minutes, which makes it an errand rather than an appointment. Walk in, hold out the hand, pay for one nail, carry on with your evening.",
+          "If you are wearing builder gel and the structure underneath is still sound, a fill keeps it. A builder gel fill costs 380K, against 400K for a fresh set on natural nails. Twenty thousand dong is not the point. You keep the length and the layer you already paid for, and the regrowth at the cuticle is filled in rather than everything being stripped off and rebuilt from nothing. For the rest of that menu, see the <a href=\"/services/biab-builder-gel/\">BIAB and builder gel page</a>.",
+          "There is a definite point where a fill stops making sense: several nails lifting at once, a free edge that has become thin and bendy, or a shape that has drifted so far from your own nail bed that filling it means building higher on a foundation that was already wrong three weeks ago. A technician who tells you so is saving you a second appointment, not selling you a first one.",
+          "If your nails feel soft after a long trip or a long-worn set, ask for a hard gel strengthening layer, from 60K, under whatever goes on next. It costs less than the repair it prevents."
+        ]
+      },
+      {
+        "h": "What nobody can tell by looking",
+        "p": [
+          "Product matters more than appearance, and appearance hides it. From across a desk, soak-off gel, hard gel and acrylic can look identical, yet they behave nothing alike once removal starts. Soak-off gel dissolves. The others do not and have to be filed down, which is slower and a different conversation about how much nail you have left.",
+          "Our own menu carries no acrylic. We work in soak-off gel systems, builder gel and GelX, so if you arrive in acrylic applied at home, say so in the message rather than at the door, and you will get an honest answer about what fits in the time you have.",
+          "That message is useful when it has three things: a photo taken in daylight rather than under a restaurant lamp, whatever word the last salon used for the product, and how many weeks ago it went on. <em>Four weeks of BIAB, two nails lifting</em> tells us more than a paragraph of description would. WhatsApp, Instagram and the phone all reach the same floor.",
+          "Not knowing what you are wearing is normal, and saying so is more useful than guessing. It means the slot gets planned for the slow version instead of the fast one, which is the difference between a relaxed hour and a technician quietly rearranging the afternoon with your hand already soaking."
+        ]
+      },
+      {
+        "h": "Where it belongs in a trip",
+        "p": [
+          "Hands run on a three to four week clock, and it is regrowth at the cuticle that sets it, not wear. This arithmetic is unkind to holidays. A set applied at home the week before a fortnight away reaches the awkward stage somewhere around the middle of your trip, and that is how people end up looking for a salon in Hoi An on a Sunday afternoon.",
+          "There are two sensible ways through. Come in during the first 48 hours and start the clock here, which is the plan we argue for in <a href=\"/journal/nails-that-last-a-da-nang-beach-week/\">the beach week guide</a>. Otherwise, come when it genuinely starts to bother you, and budget for removal as part of that visit rather than as a surprise in the middle of it.",
+          "The flight home needs a plan too. Peeling a set off at 30,000 feet is the one thing to refuse yourself. Because gel bonds to the surface of the nail, peeling takes layers of nail plate with it, and the 60K you saved on removal becomes a month of nails too thin and tender to hold the next set. If you want to travel bare but not unprotected, gel colour removal at 60K plus base and top coat only at 100K leaves your nails clean, sealed and unpainted. You will find that line on the <a href=\"/services/gel-nails/\">gel nails page</a>.",
+          "Toes are the exception that surprises people. Gel on toes is 180K and outlives the same product on your hands by a wide margin, because toenails grow slowly, so a pedicure colour applied at the start of a three-week trip usually flies home with you. Hands need a plan. Feet mostly look after themselves."
+        ]
+      },
+      {
+        "h": "Booking it, and finding us",
+        "p": [
+          "One sentence at booking does the work: there is something on that needs to come off. It changes the length of the slot and the total, and both are easier to settle in a message than at the door. For a single repair, do not bother booking. Walk-ins are welcome every day from 9 AM to 8 PM whenever a chair is free, and ten minutes for one tip almost never waits.",
+          "Every tool is sterilised before it touches you, and files and buffers are single use. This matters more during removal than at any other point in a visit, since that is when the nail plate is thinnest and most open to whatever the previous hand brought with it. Staff on the floor speak English and Vietnamese, while the iPad menu runs in 20 languages, so you can ask the product question and get the answer in yours.",
+          "You will find us at 56 Châu Thị Vĩnh Tế in the An Thuong quarter, 880 m from My Khe Beach, which is a ten to twelve minute walk, and the <a href=\"https://www.google.com/maps/dir/?api=1&destination=Reborn+Nails+%26+Retreat+Da+Nang&destination_place_id=ChIJ4S2_LGIXQjER5UUCohuc8V4\" rel=\"noopener\">directions open here</a>. Bring the hand as it is. Sometimes the right answer is that it needs nothing yet, and we will tell you that too."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Can you remove gel nails done at another salon?",
+        "Yes. Removal is a normal priced line at Reborn Nails & Retreat: gel colour removal costs 60K, builder gel removal 90K and press-on removal 70K. We do it with acetone and time rather than by forcing the old layer off, and use a drill only to take the shine and bulk off the top. Mention it when booking so that the slot is long enough, and the removal will be in the total your technician shows you on the iPad before any work begins."
+      ],
+      [
+        "Can you fix just one broken nail?",
+        "Yes, and no appointment is needed for it. A single tip repair or extension costs 55K and takes about ten minutes. Walk in any day between 9 AM and 8 PM, show us the nail, and you pay for that nail rather than a new set. When several nails have gone at once, it is usually a sign that the set is at the end of its life, and a fill or a fresh set is then better value."
+      ],
+      [
+        "Is a fill cheaper than a new set of builder gel?",
+        "Slightly in money, and considerably in nail. A builder gel fill costs 380K against 400K for a fresh set on natural nails, and it keeps the length and the structure you already have while the regrowth at the cuticle is filled in. As long as the existing set is sound, a fill is the right call. Once several nails are lifting or the free edge has thinned, the honest answer is to start again."
+      ],
+      [
+        "Should I take my nails off before flying home?",
+        "Have them removed properly rather than peeling them on the plane, because peeling pulls layers off the nail plate and leaves your nails thin for weeks. Gel colour removal at 60K takes care of it, and if you want bare nails that still have protection, base and top coat only costs 100K. Toes are another matter: gel on toes at 180K outlasts the same product on hands, so a pedicure done at the start of a three-week trip usually goes home with you intact."
+      ]
+    ]
+  },
+{
     "slug": "how-far-is-reborn-from-your-da-nang-hotel",
     "title": "How far is it, really · the salon from where you are staying in Da Nang",
     "desc": "Walking and Grab times to the salon from An Thuong, My Khe, the city centre, the Non Nuoc resorts and Hoi An, and what is worth booking from each distance.",

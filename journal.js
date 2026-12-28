@@ -14,6 +14,94 @@
 
 const JOURNAL = [
 {
+    "slug": "nail-shape-and-length-da-nang",
+    "title": "Square, almond or long · choosing nail shape and length in Da Nang",
+    "desc": "Choosing nail shape and length in Da Nang · where sets actually break, what length costs on each system, and the three sentences to say before the file.",
+    "date": "2026-12-28",
+    "cat": "Guides",
+    "read": 7,
+    "hero": "work/w8_1.jpg",
+    "tldr": [
+      "Shape is free and reversible. Length is neither, and it is the thing that decides how the next three weeks go.",
+      "Nails break at corners and at the most tapered point. A square free edge has two corners that catch on pockets, zips and door handles; rounding them into a squoval removes most of that and still reads square from above.",
+      "Gel polish at 200K works with the nail you already grew. Length has to be built: GelX full set 280K, sculpted builder gel short extension 500K, long extension 550K.",
+      "Scooter brake levers and a laptop in an An Thuong café both argue for shorter than you want. A set can be filed down at any appointment; adding length means a product and a new price."
+    ],
+    "body": [
+      {
+        "h": "The one decision nobody arrives with",
+        "p": [
+          "Most people walk in with the colour already settled. There is a screenshot, or a reel saved three weeks ago, and a firm idea about chrome or a milky white. Then a technician picks up a file and asks square or almond, and the answer comes out in roughly two seconds.",
+          "Those two seconds are the part of the set you will notice every hour for the next three weeks. Colour is something you look at. Shape is something you use, and it settles whether you can pick a coin off a table, work a zip, fasten a clasp behind your neck or get a contact lens in.",
+          "There are two questions hiding inside the one, and they are worth pulling apart. The first is the curve of the free edge, which is shape. The second is how far that edge sits past your fingertip, which is length. People answer them together and then wonder, on day four, which of the two is annoying them."
+        ]
+      },
+      {
+        "h": "Corners are where sets break",
+        "p": [
+          "The mechanics are simple. A nail gives way where force collects, and on a square free edge that means the two corners. Those corners snag on pocket linings, on car door handles, on the gap behind a scooter mirror. File them back into a squoval and most of the snagging stops, while seen from above the nail still reads as square.",
+          "<strong>Round and short oval</strong> follow the line of your fingertip and are the hardest shapes to break, which is why they are standard on anyone who works with their hands all day. <strong>Squoval</strong> is the compromise most guests leave with: flat edge, softened corners, no drama. <strong>Oval and almond</strong> remove the corners altogether, but the taper concentrates contact on a smaller point, so at short length almond is sturdy and at long length it is the shape most likely to go near the tip. <strong>Coffin, ballerina and stiletto</strong> only exist with length behind them. They are shapes for photographs and for events, and they are honest about it.",
+          "Your own hand has an opinion too. Shape should follow your cuticle line. A wide nail bed does not turn narrow because the sides were filed in; it turns thin at the sidewalls, and thin sidewalls are where lifting starts. So when a technician says oval will sit better on you than almond, that is a reading of your nail rather than a preference being pushed on you."
+        ]
+      },
+      {
+        "h": "Length is bought, shape is filed",
+        "p": [
+          "Shape costs nothing. Length is a product decision, and it helps to know which part of the menu does what.",
+          "<strong>Gel polish, 200K.</strong> This is colour on the nail you already have with no added thickness, so your length is whatever you grew. For nails that bend or split, a hard gel strengthening layer underneath, from 60K, is the cheapest insurance on the menu, and base and top coat alone is 100K if you want protection without colour. Everything else is on the <a href=\"/services/gel-nails/\">gel nails page</a>.",
+          "<strong>BIAB, 300K.</strong> Builder in a bottle puts real thickness across your own nail, so it flexes less. As a result you can keep length you have already grown and would otherwise lose to bending, a quieter benefit than it sounds. It does not create length you never had.",
+          "<strong>Length you do not have has to be built.</strong> A GelX full set costs 280K: full-cover soft gel tips, light on the hand, three to four weeks of wear, and the usual pick for a holiday. Sculpted builder gel is 400K on natural nails, 500K for a short extension and 550K for a long one. Fifty thousand dong is all that separates short from long on that menu, so money is almost never the reason to hold back. You will find both ladders on the <a href=\"/services/biab-builder-gel/\">builder gel page</a> and the <a href=\"/services/gelx-extensions/\">GelX page</a>.",
+          "Plan the exit while you are there. A single tip repair is 55K, a builder gel fill 380K, and removal runs 60K for gel colour, 70K for press-ons and 90K for builder gel. Longer sets meet all of those sooner than short ones do."
+        ]
+      },
+      {
+        "h": "What this city does to a long nail",
+        "p": [
+          "Length behaves differently in Da Nang than it does at home, for reasons that are entirely mundane.",
+          "A scooter is the big one. Brake levers want the pads of your fingers, and long tips push you into gripping with the first joint instead, on the one control where you want certainty. Riding daily argues for an edge that sits at or just past the fingertip, rounded rather than squared.",
+          "Sand is abrasive and finds seams; <a href=\"/journal/nails-that-last-a-da-nang-beach-week/\">the beach week guide</a> covers that. Length turns every ordinary knock into a worse one by giving it a longer lever. If you work from the cafés around An Thuong, a keyboard will set your limit before the beach does: beyond a few millimetres of free edge you are typing on the nail instead of the finger, and people end up filing them back by the second week anyway.",
+          "Feet are easier. Short, every time. Gel polish for toes is 180K and easily outlasts the same product on hands because toenails grow slowly, yet a long toenail in open sandals is one stubbed step from ruining an evening. In the pedicure rituals, shaping comes before colour as standard, the 65-minute Deep Care at 450K included; it is on the <a href=\"/services/spa-pedicure/\">spa pedicure page</a>."
+        ]
+      },
+      {
+        "h": "Art needs a canvas, and the canvas is the shape",
+        "p": [
+          "Design and shape get briefed in the wrong order more often than anything else at our desk. Somebody chooses art from a photo of another person's hand, and then discovers the design was drawn for a long coffin nail while they are wearing a short squoval.",
+          "Per-nail work is priced on complexity rather than on size. Hand-painted designs run 15K to 100K per nail, 3D gel flowers 40K to 70K, 3D chrome 40K to 80K, pearls, charms and glitter 20K to 80K, stickers 10K to 40K. A longer nail costs no more per nail, though it does invite the version with more going on, and that is where a set quietly doubles.",
+          "The two full-set prices behave differently from each other. Cat eye or chrome at 180K lives on an unbroken surface, so it has more to show on a long almond than on a short round. Ombré or French at 220K changes meaning with shape: on a squoval it is the classic, on a long coffin it reads as something else entirely, and the smile line has to be drawn to match the curve you picked. Settle the shape, then brief the art against it. The full list is on the <a href=\"/services/nail-art/\">nail art page</a>.",
+          "One thing worth stating flatly, because it comes up every week: artwork does not shorten the life of a set. Length does."
+        ]
+      },
+      {
+        "h": "Three sentences at the desk",
+        "p": [
+          "Before the file comes out, mention three things. How long you are in Vietnam. What your hands do all day, be it a keyboard, a toddler, a guitar or a gym bar. Whether you ride a scooter. Together those answers decide the shape, the length and whether anything strengthening goes underneath, and your technician gets more from them than from any reference photo.",
+          "Then one habit that saves whole appointments: ask to see the shape filed on both hands, held up at arm's length, before colour goes anywhere near them. Shape is settled at the file stage, and changing your mind there costs a minute. Changing it after a cured colour means removal and a restart.",
+          "Stuck between two lengths? Go with the shorter. Nails grow, any appointment can file a set down, and should something break, a single tip repair is 55K and takes about ten minutes. A gel manicure takes roughly 45 minutes and a full builder gel set roughly 80, so the shape conversation at the start costs nothing you were not already spending.",
+          "We open daily from 9 AM to 8 PM and accept walk-ins whenever a chair is free, although late afternoon fills first and anything over an hour is better messaged in advance. Each tool is sterilised before it touches you; files and buffers are single use. English and Vietnamese are spoken on the floor, and the iPad menu runs in 20 languages, which proves its worth once a conversation gets down to millimetres. You will find us at 56 Châu Thị Vĩnh Tế in the An Thuong quarter, 880 m from My Khe Beach and a 10 to 12 minute walk, and the <a href=\"https://www.google.com/maps/dir/?api=1&destination=Reborn+Nails+%26+Retreat+Da+Nang&destination_place_id=ChIJ4S2_LGIXQjER5UUCohuc8V4\" rel=\"noopener\">directions open here</a>."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "What nail shape lasts the longest?",
+        "Round, short oval and squoval last longest, because a nail breaks at its corners and at its most tapered point. A square free edge has two corners that catch on pockets, zips and door handles, and filing them back removes most of that without changing how the nail reads from above. Length matters more than shape, though: the same almond at fingertip length and at a centimetre past it are two different risks. At Reborn a single tip repair, if one does go, is 55K and takes about ten minutes."
+      ],
+      [
+        "Which nail shape suits short nails?",
+        "Squoval, round and short oval all sit well on a short nail, because they follow the fingertip instead of fighting it. Almond works too, but it needs a few millimetres of free edge to taper into, so on very short nails it ends up reading as round anyway. If your nails are short because they bend or split rather than by choice, BIAB at 300K adds thickness across your own nail so that you can grow some length before shaping it, and a hard gel strengthening layer starts at 60K."
+      ],
+      [
+        "Can I get long nails for a holiday in Vietnam?",
+        "Yes, and plenty of guests do. The usual route is GelX at 280K: full-cover soft gel tips that give instant length, stay light on the hand and last three to four weeks. Sculpted builder gel extensions cost 500K short and 550K long. Scooters are the practical catch. Long tips make brake levers awkward, so if you ride daily, ask for length just past the fingertip rather than well beyond it. Get the set removed before you fly (70K for press-ons, 90K for builder gel), because peeling one off on the plane takes layers of nail plate with it."
+      ],
+      [
+        "Can I change my nail shape at a refill?",
+        "Shorter or rounder, yes, at any appointment: shaping is part of the work either way. Going longer is a different job, because length has to be added with a product. A builder gel fill is 380K, a fresh sculpted set on natural nails 400K, a short extension 500K and a long one 550K. If you think you may want more length later, say so at the first appointment and your technician will build a shape that can take it."
+      ]
+    ]
+  },
+{
     "slug": "nails-done-elsewhere-removal-repairs-da-nang",
     "title": "Already wearing something · removal, repairs and the set you arrive in",
     "desc": "What happens to the set you arrive in · removal from 60K, a tip repair at 55K, a fill against a fresh set, and the one message to send before you book.",
